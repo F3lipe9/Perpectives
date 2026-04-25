@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+pandas
+feedparser
+httpx
+scikit-learn
+apscheduler
+anthropic

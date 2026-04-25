@@ -1,0 +1,5 @@
+source_id,name,bias_label,rss_url,logo_url
+reuters-world,Reuters World,CENTER,https://feeds.reuters.com/reuters/worldNews,https://www.reuters.com/pf/resources/images/reuters/reuters-default.png
+afp-world,AP News,CENTER,https://apnews.com/hub/ap-top-news?output=rss,https://www.ap.org/wp-content/uploads/2019/09/AssociatedPress-300x300.png
+nytimes-world,The New York Times,LEFT,https://rss.nytimes.com/services/xml/rss/nyt/World.xml,https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png
+fox-politics,Fox News Politics,RIGHT,https://feeds.foxnews.com/foxnews/politics,https://a57.foxnews.com/static/orion/styles/img/fox-news-logo.svg
